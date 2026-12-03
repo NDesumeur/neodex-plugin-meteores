@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.meteores",
   "repo": "NDesumeur/neodex-plugin-meteores",
-  "version": "1.6.0",
-  "sha256": "dd3298ebdbc9d31f27e09490678a06fa257bc1b4608eb8d9c6db34bcd3b7eef0",
-  "approvedAt": "2026-11-25T17:16:43.413Z",
+  "version": "1.6.1",
+  "sha256": "e9f6bb4feaf92cc1d7336c1d1755915020432891e2d7a0543db72a3dc58d6c82",
+  "approvedAt": "2026-12-03T13:21:54.840Z",
   "neobase": ">=4.0.0",
-  "signature": "WuZuMzn6iwfu48cTW+08Mi9GsJWw5AmnT8SBmD6xY0QzPSuSWmrssnKZ7vLGWd9IHDo9VpkmPclu8q9ESDWjDA=="
+  "signature": "SRmPdqcgyM1Q/yGNm/sJ1y1bWjIs2cL38YD/ac1x8GIakTJMNdJH2gVbaEI4ECyz/YqIVa7isYriI9msnjFyDA=="
 }
